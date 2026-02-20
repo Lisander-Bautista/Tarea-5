@@ -1,0 +1,14 @@
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\bin\Debug\net10.0\ValidadorAcceso.exe
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\bin\Debug\net10.0\ValidadorAcceso.deps.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\bin\Debug\net10.0\ValidadorAcceso.runtimeconfig.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\bin\Debug\net10.0\ValidadorAcceso.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\bin\Debug\net10.0\ValidadorAcceso.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ValidadorAcceso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ValidadorAcceso.AssemblyInfoInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ValidadorAcceso.AssemblyInfo.cs
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ValidadorAcceso.csproj.CoreCompileInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ValidadorAcceso.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\refint\ValidadorAcceso.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ValidadorAcceso.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ValidadorAcceso.genruntimeconfig.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\ValidadorAcceso\obj\Debug\net10.0\ref\ValidadorAcceso.dll

@@ -1,0 +1,14 @@
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\bin\Debug\net10.0\FormularioFlexible.exe
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\bin\Debug\net10.0\FormularioFlexible.deps.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\bin\Debug\net10.0\FormularioFlexible.runtimeconfig.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\bin\Debug\net10.0\FormularioFlexible.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\bin\Debug\net10.0\FormularioFlexible.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\FormularioFlexible.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\FormularioFlexible.AssemblyInfoInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\FormularioFlexible.AssemblyInfo.cs
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\FormularioFlexible.csproj.CoreCompileInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\FormularioFlexible.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\refint\FormularioFlexible.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\FormularioFlexible.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\FormularioFlexible.genruntimeconfig.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\FormularioFlexible\obj\Debug\net10.0\ref\FormularioFlexible.dll

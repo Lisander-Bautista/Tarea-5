@@ -1,0 +1,14 @@
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\bin\Debug\net10.0\CalculadoraModular.exe
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\bin\Debug\net10.0\CalculadoraModular.deps.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\bin\Debug\net10.0\CalculadoraModular.runtimeconfig.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\bin\Debug\net10.0\CalculadoraModular.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\bin\Debug\net10.0\CalculadoraModular.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\CalculadoraModular.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\CalculadoraModular.AssemblyInfoInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\CalculadoraModular.AssemblyInfo.cs
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\CalculadoraModular.csproj.CoreCompileInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\CalculadoraModular.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\refint\CalculadoraModular.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\CalculadoraModular.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\CalculadoraModular.genruntimeconfig.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea #5\CalculadoraModular\obj\Debug\net10.0\ref\CalculadoraModular.dll
